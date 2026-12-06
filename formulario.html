@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulário de briefing — Maçã Explosiva</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="Identidade visual para lojas virtuais: estratégia para o cliente confiar, design para ele lembrar e voltar.">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Courier+Prime&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- ===== TOPO FIXO: barra + faixa ===== -->
+<!-- ===== TOPO FIXO: barra + faixa ===== -->
+<header class="topo" id="topo">
+  <div class="wrap barra">
+    <a class="marca" href="index.html" aria-label="Maçã Explosiva — início">
+      <img class="logo" src="assets/img/logo-principal.png" alt="Maçã Explosiva">
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7h18M3 12h18M3 17h18"/></svg>
+    </button>
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="index.html#como-funciona">Como funciona</a>
+      <a href="index.html#pacotes">Pacotes</a>
+      <a href="index.html#portfolio">Portfólio</a>
+      <a href="index.html#sobre">Sobre</a>
+    </nav>
+  </div>
+  <div class="faixa" aria-hidden="true">
+    <div class="trilho"><span>Sua nova identidade visual</span><span>Guia completo da marca</span><span>Material pronto para aplicar na loja e nas redes</span><span>Faça já seu orçamento</span><span>Sua nova identidade visual</span><span>Guia completo da marca</span><span>Material pronto para aplicar na loja e nas redes</span><span>Faça já seu orçamento</span><span>Sua nova identidade visual</span><span>Guia completo da marca</span><span>Material pronto para aplicar na loja e nas redes</span><span>Faça já seu orçamento</span><span>Sua nova identidade visual</span><span>Guia completo da marca</span><span>Material pronto para aplicar na loja e nas redes</span><span>Faça já seu orçamento</span></div>
+  </div>
+</header>
+
+<main>
+
+<section class="b-capa">
+  <div class="wrap">
+    <p class="selo">Briefing do seu projeto</p>
+    <h1>Conte sobre <em class="it">a sua loja.</em></h1>
+    <p class="apoio">Que bom ter você com a gente! Este é o primeiro passo do seu projeto: suas respostas nos ajudam a criar uma marca que tem a sua cara e fala com o seu cliente. Não existe resposta certa ou errada: quanto mais detalhes, melhor.</p>
+    <ul class="b-info">
+      <li><b>Cerca de 15 minutos</b>para responder</li>
+      <li><b>Salvo automaticamente</b>neste navegador, se precisar parar</li>
+      <li><b>Envio direto</b>para a nossa equipe</li>
+    </ul>
+  </div>
+</section>
+
+
+<div class="band b-corpo">
+  <div class="wrap">
+    <form class="brief" id="briefing" novalidate>
+      <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<section class="b-sec" id="sec-0" data-titulo="Seus dados">
+  <header class="b-cab"><span class="b-num">—</span><h2>Seus dados</h2></header>
+  <div class="q" data-q="a" data-label="Seu nome" data-tipo="text">
+    <label class="ql" for="qa">Seu nome <em>*</em></label>
+    <input id="qa" name="qa" type="text" autocomplete="name" required>
+  </div>
+  <div class="q" data-q="w" data-label="Seu WhatsApp" data-tipo="text">
+    <label class="ql" for="qw">Seu WhatsApp (com DDD) <em>*</em></label>
+    <input id="qw" name="qw" type="text" inputmode="tel" autocomplete="tel" required>
+  </div>
+  <div class="q" data-q="b" data-label="Qual pacote você contratou?" data-tipo="radio">
+    <fieldset><legend class="ql">Qual pacote você contratou? <em>*</em></legend>
+    <div class="opcoes"><label><input type="radio" name="pacote" value="Essencial"> Essencial</label><label><input type="radio" name="pacote" value="Completo"> Completo</label></div>
+    </fieldset>
+  </div>
+</section>
+<section class="b-sec" id="sec-1" data-titulo="Sobre a loja">
+  <header class="b-cab"><span class="b-num">1</span><h2>Sobre a loja</h2></header>
+  <div class="q" data-q="01" data-label="Qual o nome da loja? Ele vai continuar o mesmo?" data-tipo="text+radio">
+    <label class="ql" for="q01"><span class="qn">01</span>Qual o nome da loja? Ele vai continuar o mesmo? <em>*</em></label>
+    <input id="q01" name="q01" type="text" required>
+    <div class="opcoes"><label><input type="radio" name="q01r" value="Vai continuar"> Vai continuar</label><label><input type="radio" name="q01r" value="Vai mudar"> Vai mudar</label><label><input type="radio" name="q01r" value="Ainda não sei"> Ainda não sei</label></div>
+  </div>
+  <div class="q" data-q="02" data-label="O que vocês vendem?" data-tipo="textarea">
+    <label class="ql" for="q02"><span class="qn">02</span>O que vocês vendem?</label>
+    <textarea id="q02" name="q02" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="03" data-label="Há quanto tempo a loja existe?" data-tipo="radio">
+    <fieldset><legend class="ql"><span class="qn">03</span>Há quanto tempo a loja existe?</legend>
+    <div class="opcoes"><label><input type="radio" name="q03" value="Ainda não abriu"> Ainda não abriu</label><label><input type="radio" name="q03" value="Menos de 1 ano"> Menos de 1 ano</label><label><input type="radio" name="q03" value="1 a 3 anos"> 1 a 3 anos</label><label><input type="radio" name="q03" value="Mais de 3 anos"> Mais de 3 anos</label></div>
+    </fieldset>
+  </div>
+  <div class="q" data-q="04" data-label="Qual o link da loja e dos perfis nas redes sociais?" data-tipo="textarea">
+    <label class="ql" for="q04"><span class="qn">04</span>Qual o link da loja e dos perfis nas redes sociais?</label>
+    <textarea id="q04" name="q04" rows="2"></textarea>
+  </div>
+  <div class="q" data-q="05" data-label="Como você descreveria sua loja em uma frase?" data-tipo="text">
+    <label class="ql" for="q05"><span class="qn">05</span>Como você descreveria sua loja em uma frase?</label>
+    <input id="q05" name="q05" type="text">
+  </div>
+  <div class="q" data-q="06" data-label="O que faz sua loja ser diferente das concorrentes?" data-tipo="textarea">
+    <label class="ql" for="q06"><span class="qn">06</span>O que faz sua loja ser diferente das concorrentes?</label>
+    <textarea id="q06" name="q06" rows="3"></textarea>
+  </div>
+</section>
+<section class="b-sec" id="sec-2" data-titulo="Sobre os clientes">
+  <header class="b-cab"><span class="b-num">2</span><h2>Sobre os clientes</h2></header>
+  <div class="q" data-q="07" data-label="Quem é o seu cliente ideal?" data-tipo="textarea">
+    <label class="ql" for="q07"><span class="qn">07</span>Quem é o seu cliente ideal?</label><p class="qh">Idade, gênero, estilo de vida.</p>
+    <textarea id="q07" name="q07" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="08" data-label="O que ele mais valoriza na hora de comprar?" data-tipo="check">
+    <fieldset><legend class="ql"><span class="qn">08</span>O que ele mais valoriza na hora de comprar?</legend>
+    <div class="opcoes"><label><input type="checkbox" name="q08" value="Preço"> Preço</label><label><input type="checkbox" name="q08" value="Qualidade"> Qualidade</label><label><input type="checkbox" name="q08" value="Exclusividade"> Exclusividade</label><label><input type="checkbox" name="q08" value="Atendimento"> Atendimento</label><label><input type="checkbox" name="q08" value="Rapidez"> Rapidez</label><label><input type="checkbox" name="q08" value="Sustentabilidade"> Sustentabilidade</label></div>
+    </fieldset>
+  </div>
+  <div class="q" data-q="09" data-label="Como você quer que o cliente se sinta ao entrar na sua loja?" data-tipo="textarea">
+    <label class="ql" for="q09"><span class="qn">09</span>Como você quer que o cliente se sinta ao entrar na sua loja?</label>
+    <textarea id="q09" name="q09" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="10" data-label="Por onde os clientes mais chegam até a loja?" data-tipo="check">
+    <fieldset><legend class="ql"><span class="qn">10</span>Por onde os clientes mais chegam até a loja?</legend>
+    <div class="opcoes"><label><input type="checkbox" name="q10" value="Instagram"> Instagram</label><label><input type="checkbox" name="q10" value="Google"> Google</label><label><input type="checkbox" name="q10" value="Anúncios"> Anúncios</label><label><input type="checkbox" name="q10" value="Marketplace"> Marketplace</label><label><input type="checkbox" name="q10" value="Indicação"> Indicação</label></div>
+    <label class="sub" for="q10o">Outro:</label><input id="q10o" name="q10o" type="text">
+    </fieldset>
+  </div>
+  <div class="q" data-q="11" data-label="Seus clientes costumam voltar a comprar?" data-tipo="radio">
+    <fieldset><legend class="ql"><span class="qn">11</span>Seus clientes costumam voltar a comprar?</legend>
+    <div class="opcoes"><label><input type="radio" name="q11" value="Sim, com frequência"> Sim, com frequência</label><label><input type="radio" name="q11" value="Às vezes"> Às vezes</label><label><input type="radio" name="q11" value="Raramente"> Raramente</label><label><input type="radio" name="q11" value="Não sei"> Não sei</label></div>
+    </fieldset>
+  </div>
+  <div class="q" data-q="12" data-label="Depois da venda, como você se comunica com o cliente?" data-tipo="check">
+    <fieldset><legend class="ql"><span class="qn">12</span>Depois da venda, como você se comunica com o cliente?</legend>
+    <div class="opcoes"><label><input type="checkbox" name="q12" value="E-mail"> E-mail</label><label><input type="checkbox" name="q12" value="WhatsApp"> WhatsApp</label><label><input type="checkbox" name="q12" value="Instagram"> Instagram</label><label><input type="checkbox" name="q12" value="Não me comunico"> Não me comunico</label></div>
+    </fieldset>
+  </div>
+</section>
+<section class="b-sec" id="sec-3" data-titulo="Objetivo da nova identidade">
+  <header class="b-cab"><span class="b-num">3</span><h2>Objetivo da nova identidade</h2></header>
+  <div class="q" data-q="13" data-label="É uma marca nova ou uma renovação?" data-tipo="radio">
+    <fieldset><legend class="ql"><span class="qn">13</span>É uma marca nova ou uma renovação?</legend>
+    <div class="opcoes"><label><input type="radio" name="tipo" value="Marca nova"> Marca nova</label><label><input type="radio" name="tipo" value="Renovação"> Renovação</label></div>
+    </fieldset>
+  </div>
+  <div class="q" data-q="14" data-label="O que você não gosta no visual atual?" data-tipo="textarea" data-if="tipo=Renovação">
+    <label class="ql" for="q14"><span class="qn">14</span>O que você não gosta no visual atual?</label>
+    <textarea id="q14" name="q14" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="15" data-label="Tem algo no visual atual que você quer manter?" data-tipo="textarea" data-if="tipo=Renovação">
+    <label class="ql" for="q15"><span class="qn">15</span>Tem algo no visual atual que você quer manter?</label>
+    <textarea id="q15" name="q15" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="16" data-label="Você sente que sua loja passa confiança para quem visita pela primeira vez? Por quê?" data-tipo="radio+textarea">
+    <fieldset><legend class="ql"><span class="qn">16</span>Você sente que sua loja passa confiança para quem visita pela primeira vez? Por quê?</legend>
+    <div class="opcoes"><label><input type="radio" name="q16" value="Sim"> Sim</label><label><input type="radio" name="q16" value="Em parte"> Em parte</label><label><input type="radio" name="q16" value="Não"> Não</label></div>
+    <label class="sub" for="q16t">Por quê?</label><textarea id="q16t" name="q16t" rows="2"></textarea>
+    </fieldset>
+  </div>
+  <div class="q" data-q="17" data-label="Qual o principal objetivo com o novo visual?" data-tipo="check">
+    <fieldset><legend class="ql"><span class="qn">17</span>Qual o principal objetivo com o novo visual?</legend>
+    <div class="opcoes"><label><input type="checkbox" name="q17" value="Atrair novos clientes"> Atrair novos clientes</label><label><input type="checkbox" name="q17" value="Parecer mais profissional"> Parecer mais profissional</label><label><input type="checkbox" name="q17" value="Mudar de público"> Mudar de público</label><label><input type="checkbox" name="q17" value="Se destacar da concorrência"> Se destacar da concorrência</label><label><input type="checkbox" name="q17" value="Fidelizar"> Fidelizar</label></div>
+    </fieldset>
+  </div>
+  <div class="q" data-q="18" data-label="O que você espera que mude na loja depois do novo visual?" data-tipo="textarea">
+    <label class="ql" for="q18"><span class="qn">18</span>O que você espera que mude na loja depois do novo visual?</label>
+    <textarea id="q18" name="q18" rows="3"></textarea>
+  </div>
+</section>
+<section class="b-sec" id="sec-4" data-titulo="Personalidade da marca">
+  <header class="b-cab"><span class="b-num">4</span><h2>Personalidade da marca</h2></header>
+  <div class="q" data-q="19" data-label="Se sua marca fosse uma pessoa, como ela seria?" data-tipo="textarea">
+    <label class="ql" for="q19"><span class="qn">19</span>Se sua marca fosse uma pessoa, como ela seria?</label>
+    <textarea id="q19" name="q19" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="20" data-label="Escolha 3 palavras que descrevem sua marca." data-tipo="check" data-max="3">
+    <fieldset><legend class="ql"><span class="qn">20</span>Escolha 3 palavras que descrevem sua marca.</legend>
+    <div class="opcoes"><label><input type="checkbox" name="q20" value="Moderna"> Moderna</label><label><input type="checkbox" name="q20" value="Elegante"> Elegante</label><label><input type="checkbox" name="q20" value="Divertida"> Divertida</label><label><input type="checkbox" name="q20" value="Minimalista"> Minimalista</label><label><input type="checkbox" name="q20" value="Ousada"> Ousada</label><label><input type="checkbox" name="q20" value="Acolhedora"> Acolhedora</label><label><input type="checkbox" name="q20" value="Sofisticada"> Sofisticada</label><label><input type="checkbox" name="q20" value="Jovem"> Jovem</label><label><input type="checkbox" name="q20" value="Natural"> Natural</label><label><input type="checkbox" name="q20" value="Tecnológica"> Tecnológica</label><label><input type="checkbox" name="q20" value="Delicada"> Delicada</label><label><input type="checkbox" name="q20" value="Forte"> Forte</label></div>
+    <p class="qh conta" aria-live="polite">Escolha até 3.</p>
+    </fieldset>
+  </div>
+  <div class="q" data-q="21" data-label="Em cada par, para qual lado sua marca puxa mais?" data-tipo="pares">
+    <fieldset><legend class="ql"><span class="qn">21</span>Em cada par, para qual lado sua marca puxa mais?</legend>
+    <div class="par"><span>Clássica</span><input type="range" min="1" max="5" step="1" value="3" name="q21_0" data-a="Clássica" data-b="Moderna" aria-label="Clássica ou Moderna"><span>Moderna</span></div>
+    <div class="par"><span>Séria</span><input type="range" min="1" max="5" step="1" value="3" name="q21_1" data-a="Séria" data-b="Divertida" aria-label="Séria ou Divertida"><span>Divertida</span></div>
+    <div class="par"><span>Minimalista</span><input type="range" min="1" max="5" step="1" value="3" name="q21_2" data-a="Minimalista" data-b="Cheia de detalhes" aria-label="Minimalista ou Cheia de detalhes"><span>Cheia de detalhes</span></div>
+    <div class="par"><span>Luxuosa</span><input type="range" min="1" max="5" step="1" value="3" name="q21_3" data-a="Luxuosa" data-b="Acessível" aria-label="Luxuosa ou Acessível"><span>Acessível</span></div>
+    <div class="par"><span>Delicada</span><input type="range" min="1" max="5" step="1" value="3" name="q21_4" data-a="Delicada" data-b="Marcante" aria-label="Delicada ou Marcante"><span>Marcante</span></div>
+    </fieldset>
+  </div>
+</section>
+<section class="b-sec" id="sec-5" data-titulo="Estilo visual">
+  <header class="b-cab"><span class="b-num">5</span><h2>Estilo visual</h2></header>
+  <div class="q" data-q="22" data-label="Tem cores que você gostaria de usar? Por quê?" data-tipo="textarea">
+    <label class="ql" for="q22"><span class="qn">22</span>Tem cores que você gostaria de usar? Por quê?</label>
+    <textarea id="q22" name="q22" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="23" data-label="Tem cores que você não quer de jeito nenhum?" data-tipo="textarea">
+    <label class="ql" for="q23"><span class="qn">23</span>Tem cores que você não quer de jeito nenhum?</label>
+    <textarea id="q23" name="q23" rows="2"></textarea>
+  </div>
+  <div class="q" data-q="24" data-label="Que tipo de logo você imagina?" data-tipo="radio">
+    <fieldset><legend class="ql"><span class="qn">24</span>Que tipo de logo você imagina?</legend>
+    <div class="opcoes"><label><input type="radio" name="q24" value="Só o nome escrito"> Só o nome escrito</label><label><input type="radio" name="q24" value="Símbolo + nome"> Símbolo + nome</label><label><input type="radio" name="q24" value="Só símbolo"> Só símbolo</label><label><input type="radio" name="q24" value="Emblema ou selo"> Emblema ou selo</label><label><input type="radio" name="q24" value="Não sei"> Não sei</label></div>
+    </fieldset>
+  </div>
+  <div class="q" data-q="25" data-label="Que tipo de letra você prefere?" data-tipo="radio">
+    <fieldset><legend class="ql"><span class="qn">25</span>Que tipo de letra você prefere?</legend>
+    <div class="opcoes"><label><input type="radio" name="q25" value="Mais retas e modernas"> Mais retas e modernas</label><label><input type="radio" name="q25" value="Mais clássicas e elegantes"> Mais clássicas e elegantes</label><label><input type="radio" name="q25" value="Mais manuais e artesanais"> Mais manuais e artesanais</label><label><input type="radio" name="q25" value="Não sei"> Não sei</label></div>
+    </fieldset>
+  </div>
+</section>
+<section class="b-sec" id="sec-6" data-titulo="Referências e inspirações">
+  <header class="b-cab"><span class="b-num">6</span><h2>Referências e inspirações</h2></header>
+  <div class="q destaque" data-q="26" data-label="Envie marcas, logos ou lojas que você acha bonitas (pode ser de qualquer área)." data-tipo="textarea">
+    <label class="ql" for="q26"><span class="qn">26</span>Envie marcas, logos ou lojas que você acha bonitas (pode ser de qualquer área).</label><p class="qh">Cole aqui os links (Pinterest, Instagram, sites). Se tiver imagens ou prints, pedimos depois, na nossa conversa.</p>
+    <textarea id="q26" name="q26" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="27" data-label="O que você gosta em cada uma dessas referências?" data-tipo="textarea">
+    <label class="ql" for="q27"><span class="qn">27</span>O que você gosta em cada uma dessas referências?</label>
+    <textarea id="q27" name="q27" rows="3"></textarea>
+  </div>
+  <div class="q" data-q="28" data-label="Tem alguma marca ou estilo que você não quer parecer?" data-tipo="textarea">
+    <label class="ql" for="q28"><span class="qn">28</span>Tem alguma marca ou estilo que você não quer parecer?</label>
+    <textarea id="q28" name="q28" rows="2"></textarea>
+  </div>
+  <div class="q" data-q="29" data-label="Quem são seus principais concorrentes?" data-tipo="textarea">
+    <label class="ql" for="q29"><span class="qn">29</span>Quem são seus principais concorrentes?</label><p class="qh">Links ou nomes.</p>
+    <textarea id="q29" name="q29" rows="2"></textarea>
+  </div>
+</section>
+<section class="b-sec" id="sec-7" data-titulo="Para o pacote Completo" data-se-completo>
+  <header class="b-cab"><span class="b-num">7</span><h2>Para o pacote Completo</h2></header>
+  <p class="b-aviso">Esta parte aparece porque você contratou o pacote Completo.</p>
+  <div class="q" data-q="30" data-label="Em qual plataforma fica sua loja?" data-tipo="radio">
+    <fieldset><legend class="ql"><span class="qn">30</span>Em qual plataforma fica sua loja?</legend>
+    <div class="opcoes"><label><input type="radio" name="q30" value="Shopify"> Shopify</label><label><input type="radio" name="q30" value="Nuvemshop"> Nuvemshop</label><label><input type="radio" name="q30" value="Tray"> Tray</label><label><input type="radio" name="q30" value="Loja Integrada"> Loja Integrada</label><label><input type="radio" name="q30" value="WordPress/WooCommerce"> WordPress/WooCommerce</label></div>
+    <label class="sub" for="q30o">Outro:</label><input id="q30o" name="q30o" type="text">
+    </fieldset>
+  </div>
+  <div class="q" data-q="31" data-label="Quais redes sociais você usa?" data-tipo="check">
+    <fieldset><legend class="ql"><span class="qn">31</span>Quais redes sociais você usa?</legend>
+    <div class="opcoes"><label><input type="checkbox" name="q31" value="Instagram"> Instagram</label><label><input type="checkbox" name="q31" value="TikTok"> TikTok</label><label><input type="checkbox" name="q31" value="Facebook"> Facebook</label><label><input type="checkbox" name="q31" value="Pinterest"> Pinterest</label></div>
+    <label class="sub" for="q31o">Outro:</label><input id="q31o" name="q31o" type="text">
+    </fieldset>
+  </div>
+  <div class="q" data-q="32" data-label="Tem alguma promoção, campanha ou data especial chegando que precisa de banner?" data-tipo="textarea">
+    <label class="ql" for="q32"><span class="qn">32</span>Tem alguma promoção, campanha ou data especial chegando que precisa de banner?</label>
+    <textarea id="q32" name="q32" rows="2"></textarea>
+  </div>
+  <div class="q" data-q="33" data-label="Quais selos ou ícones fazem sentido para sua loja?" data-tipo="check">
+    <fieldset><legend class="ql"><span class="qn">33</span>Quais selos ou ícones fazem sentido para sua loja?</legend>
+    <div class="opcoes"><label><input type="checkbox" name="q33" value="Frete grátis"> Frete grátis</label><label><input type="checkbox" name="q33" value="Troca fácil"> Troca fácil</label><label><input type="checkbox" name="q33" value="Compra segura"> Compra segura</label><label><input type="checkbox" name="q33" value="Parcelamento"> Parcelamento</label><label><input type="checkbox" name="q33" value="Envio rápido"> Envio rápido</label></div>
+    <label class="sub" for="q33o">Outro:</label><input id="q33o" name="q33o" type="text">
+    </fieldset>
+  </div>
+</section>
+<section class="b-sec" id="sec-8" data-titulo="Finalização">
+  <header class="b-cab"><span class="b-num">8</span><h2>Finalização</h2></header>
+  <div class="q" data-q="34" data-label="Tem algum prazo ou data importante para o lançamento do novo visual?" data-tipo="text">
+    <label class="ql" for="q34"><span class="qn">34</span>Tem algum prazo ou data importante para o lançamento do novo visual?</label>
+    <input id="q34" name="q34" type="text">
+  </div>
+  <div class="q" data-q="35" data-label="Quer contar mais alguma coisa que a gente deveria saber?" data-tipo="textarea">
+    <label class="ql" for="q35"><span class="qn">35</span>Quer contar mais alguma coisa que a gente deveria saber?</label>
+    <textarea id="q35" name="q35" rows="3"></textarea>
+  </div>
+</section>
+      <section class="b-envio">
+        <h2>Tudo pronto?</h2>
+        <p>Ao enviar, suas respostas chegam direto para a nossa equipe e o seu projeto começa. Depois da análise, entramos em contato para apresentar o esboço da sua nova identidade.</p>
+        <p class="erro" id="bErro" role="alert" hidden>Preencha o seu nome, o seu WhatsApp, o pacote e o nome da loja.</p>
+        <div class="b-botoes">
+          <button class="btn" type="submit" id="bEnviar">Enviar respostas</button>
+        </div>
+        <p class="ok" id="bOk" role="status" hidden></p>
+        <button class="limpar" type="button" id="bLimpar">Apagar respostas e começar de novo</button>
+      </section>
+    </form>
+  </div>
+</div>
+
+</main>
+
+<!-- ===== RODAPÉ ===== -->
+<footer class="rodape">
+  <div class="wrap">
+    <div class="grid">
+      <div>
+        <img src="assets/img/simbolo_branco.png" alt="Maçã Explosiva" style="width:72px">
+        <p class="frase">Identidade visual para lojas virtuais.</p>
+      </div>
+      <div>
+        <h4>Navegue</h4>
+        <ul><li><a href="index.html#como-funciona">Como funciona</a></li><li><a href="index.html#pacotes">Pacotes</a></li><li><a href="index.html#portfolio">Portfólio</a></li><li><a href="index.html#sobre">Sobre</a></li></ul>
+      </div>
+      <div>
+        <h4>Contato</h4>
+        <ul><li><a class="js-zap" href="https://wa.me/5562996653913">WhatsApp · (62) 99665-3913</a></li></ul>
+      </div>
+      <div>
+        <h4>Redes</h4>
+        <ul><li><a href="https://www.instagram.com/macaexplosiva/" target="_blank" rel="noopener">Instagram · @macaexplosiva</a></li><li><a href="https://www.linkedin.com/in/macaexplosiva/" target="_blank" rel="noopener">LinkedIn · /in/macaexplosiva</a></li></ul>
+      </div>
+    </div>
+    <div class="base">
+      <span>© <span class="ano">2026</span> Maçã Explosiva · Identidade visual para lojas virtuais</span>
+      <span class="cb"><img src="assets/img/codigo-barras.svg" alt="" style="width:96px;height:30px"></span>
+    </div>
+  </div>
+</footer>
+
+<a class="zap-flutuante js-zap" href="https://wa.me/5562996653913" aria-label="Fale com a Maçã Explosiva no WhatsApp">
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path fill="currentColor" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 6.9L3 29l6.5-2c1.9 1 4.1 1.6 6.5 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.8-1.6l-.4-.2-3.9 1.2 1.2-3.7-.3-.4c-1.2-1.7-1.8-3.7-1.8-5.8 0-5.9 4.9-10.6 11-10.6s11 4.8 11 10.6-4.9 10.5-11 10.5zm6-7.9c-.3-.2-1.9-.9-2.2-1s-.5-.2-.7.2-.8 1-1 1.2-.4.2-.7.1a8.9 8.9 0 0 1-4.4-3.8c-.3-.6.3-.5 1-1.8.1-.2 0-.4 0-.5l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6a1.2 1.2 0 0 0-.9.4 3.7 3.7 0 0 0-1.1 2.7 6.5 6.5 0 0 0 1.4 3.4 14.6 14.6 0 0 0 5.6 4.9c2.1.9 2.9 1 3.9.8.6-.1 1.9-.8 2.2-1.5s.3-1.4.2-1.5-.3-.2-.6-.3z"/></svg>
+</a>
+<script src="js/main.js"></script>
+<script src="js/formulario.js"></script>
+</body>
+</html>
