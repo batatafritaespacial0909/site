@@ -75,7 +75,7 @@
       return partes.join("\n");
     };
     const montarTexto = () => {
-      const linhas = ["BRIEFING — MAÇÃ EXPLOSIVA"];
+      const linhas = ["BRIEFING · MAÇÃ EXPLOSIVA"];
       form.querySelectorAll(".b-sec").forEach(sec => {
         if (sec.hidden) return;
         const bloco = [];
@@ -86,7 +86,7 @@
           const num = /^\d+$/.test(q.dataset.q) ? q.dataset.q + ". " : "";
           bloco.push(num + q.dataset.label + "\n" + r);
         });
-        if (bloco.length) linhas.push("", "", "— " + sec.dataset.titulo.toUpperCase() + " —", "", bloco.join("\n\n"));
+        if (bloco.length) linhas.push("", "", "· " + sec.dataset.titulo.toUpperCase() + " ·", "", bloco.join("\n\n"));
       });
       return linhas.join("\n");
     };
